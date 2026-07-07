@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/RealtimeFaceBlurring">
+        <file>camera.png</file>
+    </qresource>
+</RCC>
